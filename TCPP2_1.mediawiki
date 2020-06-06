@@ -1,0 +1,27 @@
+= A Tour of C++ (2e): Chapter 1 =
+
+Page 6:
+* <code>0b</code> - prefixes binary literals.
+
+Page 8:
+* <code>{ }</code> - initializers that avoid narrowing conversions.
+* vector initialization (huh?)
+* <code>auto</code> - best used in templates and deeply-nested type names.
+
+Page 10:
+* <code>constexpr</code> - compile-time constants.
+* <code>constexpr</code> functions may be called with non-<code>constexpr</code> arguments, but are no longer <code>constexpr</code>.
+
+Page 12:
+* Example of range-based <code>for</code>
+
+Page 13:
+* <code>nullptr</code> - unlike <code>NULL</code>, <code>nullptr_t</code> isn't convertible to <code>int</code>
+
+Page 15:
+* <code>if</code> conditions can have <code>;</code> (note: I think this is a C++17 thing?)
+
+Page 18:
+* Use <code>{ }</code> to initialize references.
+* Function arguments & return act like initialization.
+* [CG ES.9]
