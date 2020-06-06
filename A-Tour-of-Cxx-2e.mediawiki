@@ -13,7 +13,7 @@
 These notes were taken for my own purposes, and don't attempt to uniformly summarize the content.  In general, I've noted things I didn't already know, which I thought were interesting or would be worthwhile to refer back to, in the future.  I've made them public for the benefit of others, but they're to be supplemental to the publication; not intended as a substitute or a standalone work.
 
 == Chapters ==
-* [[TCPP2_1|Chapter 1]]
-* [[TCPP2_2|Chapter 2]]
-* [[TCPP2_3|Chapter 3]]
-* [[TCPP2_4|Chapter 4]]
+* [[Tour of Cxx 2e Chapter 1|Chapter 1]]
+* [[Tour of Cxx 2e Chapter 2|Chapter 2]]
+* [[Tour of Cxx 2e Chapter 3|Chapter 3]]
+* [[Tour of Cxx 2e Chapter 4|Chapter 4]]
