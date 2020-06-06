@@ -1,4 +1,5 @@
 = A Tour of C++ 2e =
+
 == Publication Data ==
 ; Title: A Tour of C++
 ; Author: Bjarne Stroustrup
