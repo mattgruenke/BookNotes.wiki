@@ -8,8 +8,9 @@ Page 6:
 == Initialization ==
 Page 8:
 * <code>{ }</code> - initializers that avoid narrowing conversions.
-* vector initialization (huh?)
-* <code>auto</code> - best used in templates and deeply-nested type names.
+* <code>{ }</code> initializers can often be used to directly initialize containers with their contents.
+* Don't use <code>auto</code>, if the type of a variable wouldn't be readily apparent or to highlight its range/precision, when they're significant concerns.
+* ''opinion:'' <code>auto</code> - best used in templates and deeply-nested type names.
 
 Page 10:
 * <code>constexpr</code> - compile-time constants.
