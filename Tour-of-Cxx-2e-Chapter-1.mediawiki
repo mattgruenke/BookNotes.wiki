@@ -1,24 +1,28 @@
 = A Tour of C++ (2e): Chapter 1 - The Basics =
 
-== Types, Variables, and Arithmetic ==
+== 1.4 Types, Variables, and Arithmetic ==
 Page 6:
 * <code>0b</code> - prefixes binary literals.
 * <code>'</code> can be used as a digit separator (e.g. <code>1'000'000</code>)
 
-== Initialization ==
+=== 1.4.2 Initialization ===
 Page 8:
 * <code>{ }</code> - initializers that avoid narrowing conversions.
 * <code>{ }</code> initializers can often be used to directly initialize containers with their contents.
 * Don't use <code>auto</code>, if the type of a variable wouldn't be readily apparent or to highlight its range/precision, when they're significant concerns.
 * ''opinion:'' <code>auto</code> - best used in templates and deeply-nested type names.
 
+== 1.6 Constants ==
 Page 10:
-* <code>constexpr</code> - compile-time constants.
+* <code>constexpr</code> - asserts compile-time constants.
 * <code>constexpr</code> functions may be called with non-<code>constexpr</code> arguments, but are no longer <code>constexpr</code>.
 
+== 1.7 Pointers, Arrays, and References ==
 Page 12:
-* Example of range-based <code>for</code>
+* Range-<code>for</code> can iterate over container contents
+* Range-<code>for</code> can iterate over explicit lists
 
+=== 1.7.1 The Null Pointer ===
 Page 13:
 * <code>nullptr</code> - unlike <code>NULL</code>, <code>nullptr_t</code> isn't convertible to <code>int</code>
 
