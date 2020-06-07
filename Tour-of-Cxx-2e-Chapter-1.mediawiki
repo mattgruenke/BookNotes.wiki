@@ -26,10 +26,16 @@ Page 12:
 Page 13:
 * <code>nullptr</code> - unlike <code>NULL</code>, <code>nullptr_t</code> isn't convertible to <code>int</code>
 
+== 1.8 Tests ==
 Page 15:
-* <code>if</code> conditions can have <code>;</code> (note: I think this is a C++17 thing?)
+* <code>if</code> conditions can have a separate test, separated by a <code>;</code> (note: I think this is C++17?)
 
+== 1.9 Mapping to Hardware ==
+=== 1.9.2 Initialization ===
 Page 18:
 * Use <code>{ }</code> to initialize references.
 * Function arguments & return act like initialization.
-* [CG ES.9]
+
+== 1.10 Advice ==
+Page 19:
+* Avoid <code>ALL_CAPS</code> names (See [https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#Res-not-CAPS C++ Core Guidelines: Expressions and Statements - rule 9])
