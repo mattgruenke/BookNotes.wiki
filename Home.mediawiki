@@ -1,5 +1,5 @@
 = Book Notes =
-Notes about from books I've read. 
+Notes about books I've read. 
 
 == License ==
 These notes are provided under the terms of Creative Commons Zero v1.0 Universal.
