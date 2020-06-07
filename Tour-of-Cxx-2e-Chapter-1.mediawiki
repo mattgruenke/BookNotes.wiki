@@ -1,12 +1,11 @@
-= A Tour of C++ (2e): Chapter 1 =
+= A Tour of C++ (2e): Chapter 1 - The Basics =
 
-== The Basics ==
-=== Types, Variables, and Arithmetic ===
+== Types, Variables, and Arithmetic ==
 Page 6:
 * <code>0b</code> - prefixes binary literals.
 * <code>'</code> can be used as a digit separator (e.g. <code>1'000'000</code>)
 
-=== Initialization ===
+== Initialization ==
 Page 8:
 * <code>{ }</code> - initializers that avoid narrowing conversions.
 * vector initialization (huh?)
