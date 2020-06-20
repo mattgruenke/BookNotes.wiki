@@ -15,5 +15,5 @@ Page 53:
 
 == 4.3 Abstract Types ==
 Page 55:
-* <code>override</code> qualifier designates a function as overriding a member of a baseclass.
-* This is useful for catching spelling or type inconsistencies that would otherwise prevent it from overriding the intended baseclass method.
+* The <code>override</code> qualifier designates a function as overriding a method of one of its baseclasses.
+* This is useful for catching spelling or type inconsistencies that would cause it to act as a new and distinct method, instead of overriding the intended baseclass method.
