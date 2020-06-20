@@ -1,0 +1,14 @@
+= A Tour of C++ (2e): Chapter 2 - User-Defined Types =
+
+== 2.4 Unions ==
+Page 26:
+* prefer <code>std::variant<></code> over plain <code>union</code>.
+
+== 2.5 Enumerations ==
+Page 27:
+
+<code>enum class</code> types:
+* can't be implicitly converted to/from <code>int</code>.
+* can be 'explicitly' constructed from <code>int</code> - even using <code>{}</code>'s.
+* default operations include initialization, assignment, and comparison.
+* can be extended with user-defined operators.
