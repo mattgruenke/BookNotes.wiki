@@ -1,0 +1,25 @@
+= A Tour of C++ (2e): Chapter 3 - Modularity =
+
+== 3.5 Error Handling ==
+=== 3.5.2 Invariants ===
+Page 37:
+* As functions have preconditions, classes have invariants.
+* Constructors establish invariants and throw if they cannot.
+
+=== 3.5.5 Static Assertions ===
+Page 40:
+* <code>static_assert( condition );</code>
+* <code>static_assert( condition, message );</code>
+
+== 3.6 Function Arguments and Return Values ==
+=== 3.6.2 Value Return ===
+Page 43:
+* <code>auto</code> return value types sohuld be used only for generics and lambdas, since small implementation changes can result in non-local interface changes.
+
+=== 3.6.3 Structured Binding ===
+Page 44:
+
+Given <code>struct Entry { string name; int value; };</code>:
+* <code>Entry f() { return { "foo", 42 }; }</code>
+* <code>auto [n, v] = f();</code>
+* Can also use <code>const</code> and <code>&</code> qualifies.  For example: <code>const auto &[n, v] = e;</code>
