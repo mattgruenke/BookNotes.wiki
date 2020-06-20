@@ -1,0 +1,19 @@
+= A Tour of C++ (2e): Chapter 4 - Classes =
+
+== 4.1 Intro ==
+Page 48:
+* A class is used to represent a concept.
+
+== 4.2 Concrete Types ==
+Page 48:
+* The defining characteristic of concrete types: their representation is part of their definition.
+
+=== 4.2.3 Initializing Constructors ===
+Page 53:
+* To define an initializer list constructor, use a parameter of type <code>std::initializer_list<></code>.
+* <code>std::initializer_list<></code> seems to have a standard, container-like interface.
+
+== 4.3 Abstract Types ==
+Page 55:
+* <code>override</code> qualifier designates a function as overriding a member of a baseclass.
+* This is useful for catching spelling or type inconsistencies that would otherwise prevent it from overriding the intended baseclass method.
