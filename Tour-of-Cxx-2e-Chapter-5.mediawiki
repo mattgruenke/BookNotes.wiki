@@ -27,10 +27,14 @@ Page 68:
 * members with those initializers can still be overridden in constructors' initializer lists
 
 == 5.2 Copy and Move ==
+=== 5.2.1 Copying Containers ===
+Page 69:
+* If a class has a user-defined destructor, it probably needs a user-defined or deleted copy and move.
+
 === 5.2.2 Moving Containers ===
 Page 72:
-* 
-
+* Move operations are applied when an rvalue reference<ref>note out rvalues</ref> is used as an initializer or the right-hand of an assignment.
+* Moving should always leave an object in a state where it is both destroyable and reusable (after an inter
 == 5.4 Conventional Operations ==
 === 5.4.1 Comparisons ===
 Page 74:
@@ -43,3 +47,6 @@ Page 76:
 === 5.4.5 <code>swap()</code> ====
 Page 76:
 *
+
+== Notes ==
+{{reflist}}
