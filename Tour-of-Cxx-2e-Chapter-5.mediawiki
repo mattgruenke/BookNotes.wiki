@@ -33,8 +33,14 @@ Page 69:
 
 === 5.2.2 Moving Containers ===
 Page 72:
-* Move operations are applied when an rvalue reference<ref>note out rvalues</ref> is used as an initializer or the right-hand of an assignment.
-* Moving should always leave an object in a state where it is both destroyable and reusable (after an inter
+* Move operations are applied when an rvalue reference<ref>An rvalue reference basically represents a value that can't be assigned to, which makes it safe to steal its value.</ref> is used as an initializer or the right-hand of an assignment.
+* Moving should always leave an object in a state where it is destroyable.
+* Moving should also leave the object reusable, after an intervening assignment.<ref>Some standard library algorithms supposedly depend on this behavior.</ref>
+* '''Aside:''' Callers should assume nothing else about the state of an object that has been moved from.  Moving is not required to return the source to an empty or pristine state.
+* <code>std::move()</code> simply returns an rvalue reference to its its parameter.
+* The compiler is obliged to elide most copies associated with initialization, leading to move constructors being invoked somewhat rarely.
+* Since copies during assignments typically ''cannot'' be elided, it's important to use moves in these cases.
+
 == 5.4 Conventional Operations ==
 === 5.4.1 Comparisons ===
 Page 74:
@@ -49,4 +55,4 @@ Page 76:
 *
 
 == Notes ==
-{{reflist}}
+<references/>
