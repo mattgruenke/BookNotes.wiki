@@ -1,0 +1,28 @@
+= A Tour of C++ (2e): Chapter 5 - Essential Operations =
+
+== 5.1 Intro ==
+=== 5.1.1 Essential Operations ===
+Page 66:
+* 
+
+=== 5.1.2 Member Initializers ===
+Page 68:
+* 
+
+== 5.2 Copy and Move ==
+=== 5.2.2 Moving Containers ===
+Page 72:
+* 
+
+== 5.4 Conventional Operations ==
+=== 5.4.1 Comparisons ===
+Page 74:
+*
+
+=== 5.4.4 User-Defined Literals ===
+Page 76:
+*
+
+=== 5.4.5 <code>swap()</code> ====
+Page 76:
+*
