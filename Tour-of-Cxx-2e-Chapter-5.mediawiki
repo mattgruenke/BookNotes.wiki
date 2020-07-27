@@ -3,16 +3,28 @@
 == 5.1 Introduction ==
 === 5.1.1 Essential Operations ===
 Page 66:
-* To request the compiler generate an essential operation, declare it as default:
-<syntaxhighlight lang="cpp">
-class C
-{
-public:
-    C( const C &) = default;
-};</syntaxhighlight>
+* To request the compiler generate an essential operation, declare it as <code>default</code>:
+<pre>
+    class C
+    {
+    public:
+        C( const C &) = default;
+    };</pre>
+* Being explicit about generating some defaults disables implicit generation of others.
+* To prevent the compiler from generating a function, delete it as <code>delete</code>:
+<pre>
+    class C
+    {
+    public:
+        C( const C &) = delete;
+    };</pre>
+* <code>delete</code> can be used to suppress other functions.
+* classes with pointer members often need a custom copy, move, and destructor.
+
 === 5.1.2 Member Initializers ===
 Page 68:
-* 
+* class definitions can contain default member initializers
+* members with those initializers can still be overridden in constructors' initializer lists
 
 == 5.2 Copy and Move ==
 === 5.2.2 Moving Containers ===
