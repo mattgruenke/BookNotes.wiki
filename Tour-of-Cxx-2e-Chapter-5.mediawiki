@@ -44,15 +44,17 @@ Page 72:
 == 5.4 Conventional Operations ==
 === 5.4.1 Comparisons ===
 Page 74:
-*
+* After a copy, the original and the copy should be equal.
+* define binary operators as non-member functions.
 
 === 5.4.4 User-Defined Literals ===
 Page 76:
-*
+* <code>T operator""χ( U );</code> defines a UDL for <code>T</code> of suffix <code>χ</code>, applied to a literal of type <code>U</code>.
 
 === 5.4.5 <code>swap()</code> ====
 Page 76:
-*
+* <code>std::swap()</code> is implemented as 3 moves, and is used by standard library algorithms.
+* If a type is expensive to copy, define move constructor & assignment and/or a custom <code>swap()</code>.
 
 == Notes ==
 <references/>
