@@ -33,3 +33,6 @@ These notes were taken for my own purposes, and don't attempt to uniformly summa
 * [[Tour of Cxx 2e Chapter 2|Chapter 2]]
 * [[Tour of Cxx 2e Chapter 3|Chapter 3]]
 * [[Tour of Cxx 2e Chapter 4|Chapter 4]]
+* [[Tour of Cxx 2e Chapter 5|Chapter 5]]
+* [[Tour of Cxx 2e Chapter 6|Chapter 6]]
+* [[Tour of Cxx 2e Chapter 7|Chapter 7]]
