@@ -1,10 +1,15 @@
 = A Tour of C++ (2e): Chapter 5 - Essential Operations =
 
-== 5.1 Intro ==
+== 5.1 Introduction ==
 === 5.1.1 Essential Operations ===
 Page 66:
-* 
-
+* To request the compiler generate an essential operation, declare it as default:
+<syntaxhighlight lang="cpp">
+class C
+{
+public:
+    C( const C &) = default;
+};</syntaxhighlight>
 === 5.1.2 Member Initializers ===
 Page 68:
 * 
