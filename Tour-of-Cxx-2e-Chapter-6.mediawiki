@@ -22,12 +22,15 @@ Page 86:
 == 6.4 Template Mechanisms ==
 === 6.4.1 Variable Templates ===
 Page 89:
-*
+* Variable templates can be defined like: <code>template< typename T > constexpr T name = 35;</code>
+* Variable templates can be used like: <code>name< float > + 7</code>
 
 === 6.4.2 Aliases ===
 Page 90:
-*
+* type aliases can be defined like: <code>using name = type;</code>
+* type aliases can even be templates: <code>template< typename TimeType > using Timeline = std::map< TimeType, std::string >;</code>
 
 === 6.4.3 Compile-Time <code>if</code> ===
 Page 91:
-*
+* In C++17: <code>if constexpr( condition ) ... ;</code>
+* May also have a <code>else ... ;</code> clause.
