@@ -31,8 +31,10 @@ Page 103:
 
 == 7.5 Template Compilation Model ==
 Page 104:
-* 
+* Templates operate on values -- not objects.
+** except for <code>constexpr</code> variables.
 
 == 7.6 Advice ==
 Page 105:
-*
+* Only use variadic templates for functions with parameters that vary in both number ''and'' type.
+* For functions with a variable number of parameters of the same type, prefer initializer lists.
