@@ -9,7 +9,15 @@ Page 84:
 == 6.3 Parameterized Operations ==
 === 6.3.3 Lambda Expressions ===
 Page 86:
-*
+* The capture list <code>[]</code> specifies the relation of variables in the lambda to those in the containing scope.
+*; <code>[&]</code>  : access-by-reference
+*; <code>[=]</code>  : access-by-copy
+*; <code>[]</code>   : capture-nothing
+*; <code>[&x]</code> : capture <code>x</code> by reference
+*; <code>[=x]</code> : capture <code>x</code> by copy
+* Lambda parameter lists can use <code>auto</code>, unlike normal function parameter lists.
+* Lambdas with <code>auto</code> parameters are templates, and known as "generic lambdas".
+* Lambdas simplify initialization by allowing multiple statements to be used in place of an expression.
 
 == 6.4 Template Mechanisms ==
 === 6.4.1 Variable Templates ===
