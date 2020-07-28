@@ -3,7 +3,8 @@
 == 6.2 Parameterized Types ==
 === 6.2.3 Template Argument Deduction ===
 Page 84:
-* 
+* Deduction Guides can be used to connect constructor template and class template parameters: <code>template< typename T > A( T ) -> A< typename T::value_type >;</code>
+* Try to design your classes so they don't need deduction guides.
 
 == 6.3 Parameterized Operations ==
 === 6.3.3 Lambda Expressions ===
