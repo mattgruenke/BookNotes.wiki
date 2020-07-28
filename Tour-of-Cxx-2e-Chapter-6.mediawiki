@@ -1,0 +1,24 @@
+= A Tour of C++ (2e): Chapter 6 - Templates =
+
+== 6.2 Parameterized Types ==
+=== 6.2.3 Template Argument Deduction ===
+Page 84:
+* 
+
+== 6.3 Parameterized Operations ==
+=== 6.3.3 Lambda Expressions ===
+Page 86:
+*
+
+== 6.4 Template Mechanisms ==
+=== 6.4.1 Variable Templates ===
+Page 89:
+*
+
+=== 6.4.2 Aliases ===
+Page 90:
+*
+
+=== 6.4.3 Compile-Time <code>if</code> ===
+Page 91:
+*
