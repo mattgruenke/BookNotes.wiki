@@ -3,15 +3,31 @@
 == 7.4 Variadic Templates ==
 Page 101:
 * syntax: <code>template< typename... Types > void f( Types... params );</code>
-*
+* Param pack can be referenced like: <code>f( params... );</code>
+* Number of params can be queried using <code>sizeof...( params )</code>
+* Can be combined with non-variable params: <code>template< typename Head, typename... Tail > f( Head, Tail... );</code>
+* Compile-time <code>if</code> can be used with <code>sizeof...()</code> to halt tail-recursion.
 
 === 7.4.1 Fold Expressions ===
 Page 102:
-*
+* Enable parameter pack expansion without tail-recursion.
+* Right-fold expressions have the form: <code>(v + ... + x)</code>, where <code>v</code> is a parameter pack.  They are right-associative.
+* Left-fold expressions have the form <code>(x + ... + v)</code>, conversely.  They are left-associative.
+* <code>operator<<()</code> is also supported, leading to uses like <code>(std::cout << ... << v) << "\n";</code>
+
+Page 103:
+* Fold expressions can also be used to invoke function call sequences, such as: <code>(vec.push_back( v )...);</code>
 
 === 7.4.2 Forwarding Arguments  ===
 Page 103:
-*
+* <code>std::forward<>()</code> is provided as a way to move arguments from within one function to another.
+<pre>
+    template< typename func_t, typename... args_t >
+        void apply( func_t &f, args_t &&... args )
+    {
+        f( std::forward< args_t >( args )... );
+    }
+</pre>
 
 == 7.5 Template Compilation Model ==
 Page 104:
